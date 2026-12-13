@@ -21,8 +21,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap">
-<link rel="preload" href="/styles.css?v=d2ffa77a" as="style">
-<link rel="stylesheet" href="/styles.css?v=d2ffa77a">
+<link rel="preload" href="/styles.css?v=86e16cd7" as="style">
+<link rel="stylesheet" href="/styles.css?v=86e16cd7">
 </head>
 <body class="hub-page">
 
@@ -124,6 +124,13 @@
   <!-- ESTADO DO MODELO -->
   <div class="proj-note reveal" data-ml-ok data-flag="ML_IN_PRODUCTION=true" hidden>O modelo <span data-ml-field="model_version">2.0.0</span> (probabilidade de PHA) está em produção.</div>
   <div class="proj-note reveal" data-ml-ok data-flag="ML_IN_PRODUCTION=false" hidden>O modelo <span data-ml-field="model_version">2.0.0</span> foi validado, mas ainda não está em produção. Hoje o dashboard ainda exibe o rótulo do modelo anterior, em migração.</div>
+
+  <figure class="metric-figure">
+        <figcaption>Classificação de asteroides · PR-AUC</figcaption>
+        <div class="metric-row"><span>Modelo</span><span class="metric-track" aria-hidden="true"><i style="width:64%"></i></span><b>0,64</b></div>
+        <div class="metric-row"><span>Magnitude</span><span class="metric-track" aria-hidden="true"><i style="width:36%"></i></span><b>0,36</b></div>
+        <p>Comparação com a magnitude isolada, reunindo as previsões fora da amostra das cinco partições. A métrica avalia a classificação PHA da NASA, não o risco de colisão.</p>
+      </figure>
 
   <section class="proj-case reveal">
     <h2>Problema</h2>
@@ -227,6 +234,6 @@
 </footer>
 <!--/include:footer-->
 
-<script src="/main.js?v=d29e0930"></script>
+<script src="/main.js?v=36005026"></script>
 </body>
 </html>

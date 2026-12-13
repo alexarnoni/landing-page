@@ -21,8 +21,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap">
-<link rel="preload" href="/styles.css?v=d2ffa77a" as="style">
-<link rel="stylesheet" href="/styles.css?v=d2ffa77a">
+<link rel="preload" href="/styles.css?v=86e16cd7" as="style">
+<link rel="stylesheet" href="/styles.css?v=86e16cd7">
 </head>
 <body class="hub-page">
 
@@ -84,7 +84,7 @@
       <div class="hub-hero-tag">
         <span class="hub-hero-dot" aria-hidden="true"></span>
         <span>Analista de Dados · Engenharia de Dados</span>
-        <span class="hub-hero-loc">· Praia Grande, SP</span>
+        <span class="hub-hero-loc">Praia Grande, SP</span>
       </div>
       <h1 class="hub-hero-name">Alexandre<br>Arnoni</h1>
       <div class="hub-hero-divider"></div>
@@ -115,6 +115,7 @@
     </div>
     <div class="hub-proj-grid">
       <div class="hub-proj-card">
+        <svg class="project-mark" viewBox="0 0 72 48" aria-hidden="true"><use href="/assets/project-marks.svg#acervo"/></svg>
         <div class="hub-proj-tag">⬡ Em produção</div>
         <div class="hub-proj-name">Acervo</div>
         <div class="hub-proj-desc">Em 2020, meu artista mais ouvido respondeu por 36% das minhas reproduções. Em 2025, o líder do ano ficou com 10%. Com Python, analisei cerca de 413 mil registros de 12 anos de Spotify. No painel público, dá para explorar como meu gosto musical mudou.</div>
@@ -124,13 +125,14 @@
             <span class="hub-proj-pill">PostgreSQL</span>
             <span class="hub-proj-pill">FastAPI</span>
           </div>
-          <div style="display:flex;gap:12px;">
-            <a href="/acervo/" class="hub-proj-link">ver projeto →</a>
-            <a href="https://github.com/alexarnoni/acervo" class="hub-proj-link" target="_blank" rel="noopener noreferrer">github →</a>
+          <div class="project-actions">
+            <a href="/acervo/" class="hub-proj-link" aria-label="Ver projeto · Acervo">Ver projeto <span aria-hidden="true">→</span></a>
+            <a href="https://github.com/alexarnoni/acervo" class="hub-proj-link" target="_blank" rel="noopener noreferrer" aria-label="GitHub · Acervo">GitHub <span aria-hidden="true">↗</span></a>
           </div>
         </div>
       </div>
       <div class="hub-proj-card">
+        <svg class="project-mark" viewBox="0 0 72 48" aria-hidden="true"><use href="/assets/project-marks.svg#encore"/></svg>
         <div class="hub-proj-tag">⬡ Em produção</div>
         <div class="hub-proj-name">Encore</div>
         <div class="hub-proj-desc">Quais músicas sobrevivem de uma turnê para outra? Analiso os repertórios de sete bandas. O Airflow coordena a coleta de duas APIs e o dbt modela os dados que alimentam o site.</div>
@@ -140,13 +142,14 @@
             <span class="hub-proj-pill">Airflow</span>
             <span class="hub-proj-pill">dbt Core</span>
           </div>
-          <div style="display:flex;gap:12px;">
-            <a href="/encore/" class="hub-proj-link">ver projeto →</a>
-            <a href="https://github.com/alexarnoni/encore-setlist-analytics" class="hub-proj-link" target="_blank" rel="noopener noreferrer">github →</a>
+          <div class="project-actions">
+            <a href="/encore/" class="hub-proj-link" aria-label="Ver projeto · Encore">Ver projeto <span aria-hidden="true">→</span></a>
+            <a href="https://github.com/alexarnoni/encore-setlist-analytics" class="hub-proj-link" target="_blank" rel="noopener noreferrer" aria-label="GitHub · Encore">GitHub <span aria-hidden="true">↗</span></a>
           </div>
         </div>
       </div>
       <div class="hub-proj-card">
+        <svg class="project-mark" viewBox="0 0 72 48" aria-hidden="true"><use href="/assets/project-marks.svg#apuracao"/></svg>
         <div class="hub-proj-tag">⬡ Edição encerrada</div>
         <div class="hub-proj-name">Apuração ao vivo</div>
         <div class="hub-proj-desc">Quanto uma projeção muda ao longo da apuração? Acompanhei o segundo turno de 2026 com dados abertos do TSE. O painel permite comparar as projeções de cada etapa da contagem com o resultado final.</div>
@@ -156,13 +159,14 @@
             <span class="hub-proj-pill">TSE</span>
             <span class="hub-proj-pill">Cloudflare</span>
           </div>
-          <div style="display:flex;gap:12px;">
-            <a href="/apuracao/" class="hub-proj-link">ver projeto →</a>
-            <a href="https://github.com/alexarnoni/apuracao-eleicoes" class="hub-proj-link" target="_blank" rel="noopener noreferrer">github →</a>
+          <div class="project-actions">
+            <a href="/apuracao/" class="hub-proj-link" aria-label="Ver projeto · Apuração ao vivo">Ver projeto <span aria-hidden="true">→</span></a>
+            <a href="https://github.com/alexarnoni/apuracao-eleicoes" class="hub-proj-link" target="_blank" rel="noopener noreferrer" aria-label="GitHub · Apuração ao vivo">GitHub <span aria-hidden="true">↗</span></a>
           </div>
         </div>
       </div>
       <div class="hub-proj-card">
+        <svg class="project-mark" viewBox="0 0 72 48" aria-hidden="true"><use href="/assets/project-marks.svg#astraea"/></svg>
         <div class="hub-proj-tag">⬡ Em produção</div>
         <div class="hub-proj-name">Astraea</div>
         <div class="hub-proj-desc">Coleto dados da NASA sobre asteroides e eventos solares, modelo os registros com dbt e publico uma API com FastAPI. O modelo estima a chance de a NASA classificar um asteroide como potencialmente perigoso. O painel calcula o risco com uma regra própria.</div>
@@ -172,9 +176,9 @@
             <span class="hub-proj-pill">dbt Core</span>
             <span class="hub-proj-pill">scikit-learn</span>
           </div>
-          <div style="display:flex;gap:12px;">
-            <a href="/astraea/" class="hub-proj-link">ver projeto →</a>
-            <a href="https://github.com/alexarnoni/astraea" class="hub-proj-link" target="_blank" rel="noopener noreferrer">github →</a>
+          <div class="project-actions">
+            <a href="/astraea/" class="hub-proj-link" aria-label="Ver projeto · Astraea">Ver projeto <span aria-hidden="true">→</span></a>
+            <a href="https://github.com/alexarnoni/astraea" class="hub-proj-link" target="_blank" rel="noopener noreferrer" aria-label="GitHub · Astraea">GitHub <span aria-hidden="true">↗</span></a>
           </div>
         </div>
       </div>
@@ -183,6 +187,7 @@
     <div class="hub-proj-group">
       <div class="hub-proj-grid">
       <div class="hub-proj-card">
+        <svg class="project-mark" viewBox="0 0 72 48" aria-hidden="true"><use href="/assets/project-marks.svg#olheiro"/></svg>
         <div class="hub-proj-tag">⬡ Coleta pausada</div>
         <div class="hub-proj-name">Olheiro</div>
         <div class="hub-proj-desc">Desenvolvi o Garimpo para comparar jogadores do Brasileirão Série A por posição. Pausei a atualização dos dados pelo custo da API SportDB. O código e os dados já coletados continuam disponíveis.</div>
@@ -192,9 +197,9 @@
             <span class="hub-proj-pill">PostgreSQL</span>
             <span class="hub-proj-pill">Docker</span>
           </div>
-          <div style="display:flex;gap:12px;">
-            <a href="/olheiro/" class="hub-proj-link">ver projeto →</a>
-            <a href="https://github.com/alexarnoni/scout" class="hub-proj-link" target="_blank" rel="noopener noreferrer">github →</a>
+          <div class="project-actions">
+            <a href="/olheiro/" class="hub-proj-link" aria-label="Ver projeto · Olheiro">Ver projeto <span aria-hidden="true">→</span></a>
+            <a href="https://github.com/alexarnoni/scout" class="hub-proj-link" target="_blank" rel="noopener noreferrer" aria-label="GitHub · Olheiro">GitHub <span aria-hidden="true">↗</span></a>
           </div>
         </div>
       </div>
@@ -205,6 +210,7 @@
       <h3 class="hub-proj-group-title">Arquivo</h3>
       <div class="hub-proj-grid">
       <div class="hub-proj-card">
+        <svg class="project-mark" viewBox="0 0 72 48" aria-hidden="true"><use href="/assets/project-marks.svg#bot"/></svg>
         <div class="hub-proj-tag">⬡ Encerrado</div>
         <div class="hub-proj-name">EV+ Sports Analyzer</div>
         <div class="hub-proj-desc">Criei um bot que acompanhava odds de mais de 200 ligas, calculava o valor esperado e enviava alertas pelo Telegram. Guardei o histórico em SQLite. O projeto foi encerrado.</div>
@@ -215,13 +221,14 @@
             <span class="hub-proj-pill">SQLite</span>
             <span class="hub-proj-pill">Telegram</span>
           </div>
-          <div style="display:flex;gap:12px;">
-            <a href="/bot/" class="hub-proj-link">ver projeto →</a>
-            <a href="https://github.com/alexarnoni/bot-ev-sqlite" class="hub-proj-link" target="_blank" rel="noopener noreferrer">github →</a>
+          <div class="project-actions">
+            <a href="/bot/" class="hub-proj-link" aria-label="Ver projeto · EV+ Sports Analyzer">Ver projeto <span aria-hidden="true">→</span></a>
+            <a href="https://github.com/alexarnoni/bot-ev-sqlite" class="hub-proj-link" target="_blank" rel="noopener noreferrer" aria-label="GitHub · EV+ Sports Analyzer">GitHub <span aria-hidden="true">↗</span></a>
           </div>
         </div>
       </div>
       <div class="hub-proj-card">
+        <svg class="project-mark" viewBox="0 0 72 48" aria-hidden="true"><use href="/assets/project-marks.svg#finance"/></svg>
         <div class="hub-proj-tag">⬡ Projeto encerrado</div>
         <div class="hub-proj-name">Luro</div>
         <div class="hub-proj-desc">Comecei o Luro para aprender a construir um app de finanças pessoais do zero. Acabei implementando login por magic link, importação de extratos e categorização de despesas com um modelo de linguagem. Pausei o desenvolvimento para priorizar outros projetos.</div>
@@ -231,7 +238,7 @@
             <span class="hub-proj-pill">PostgreSQL</span>
             <span class="hub-proj-pill">LLM</span>
           </div>
-          <a href="/finance/" class="hub-proj-link">luro →</a>
+          <a href="/finance/" class="hub-proj-link" aria-label="Ver projeto · Luro">Ver projeto <span aria-hidden="true">→</span></a>
         </div>
       </div>
       </div>
@@ -380,6 +387,6 @@
 </footer>
 <!--/include:footer-->
 
-<script src="/main.js?v=d29e0930"></script>
+<script src="/main.js?v=36005026"></script>
 </body>
 </html>

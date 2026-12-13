@@ -93,6 +93,10 @@ function checkNavOverflow() {
 
   if (!navContainer || !brand || !navList) return;
 
+  if (window.innerWidth <= 768) {
+    document.documentElement.classList.remove('nav-overflow');
+    return;
+  }
   const containerWidth = navContainer.offsetWidth;
   const brandWidth = brand.offsetWidth;
   const navWidth = navList.scrollWidth;
@@ -120,7 +124,8 @@ function initMobileMenu() {
     menu.classList.toggle('is-open', open);
     toggle.setAttribute('aria-expanded', String(open));
     menu.setAttribute('aria-hidden', String(!open));
-    toggle.setAttribute('aria-label', open ? 'Fechar menu' : 'Abrir menu');
+    const labels = PAGE_LANG === 'en' ? ['Open menu', 'Close menu'] : ['Abrir menu', 'Fechar menu'];
+    toggle.setAttribute('aria-label', labels[Number(open)]);
   };
 
   toggle.addEventListener('click', () => {
@@ -137,10 +142,15 @@ function initMobileMenu() {
 
   menu.addEventListener('click', (e) => {
     if (e.target.closest('a')) {
-      setMenuState(false);
+      if (menu.classList.contains('is-open')) setMenuState(false);
     }
   });
 
+  document.addEventListener('click', (event) => {
+    if (menu.classList.contains('is-open') && !menu.contains(event.target) && !toggle.contains(event.target)) {
+      setMenuState(false);
+    }
+  });
   window.addEventListener('resize', () => {
     if (window.innerWidth > MOBILE_BREAKPOINT) {
       menu.classList.remove('is-open');
@@ -386,14 +396,23 @@ function initCvMenus() {
       summary.setAttribute('aria-haspopup', 'true');
       summary.setAttribute('aria-expanded', String(menu.open));
     }
+    function positionList() {
+      if (!menu.open) return;
+      const rect = menu.getBoundingClientRect();
+      const left = Math.min(rect.left, document.documentElement.clientWidth - list.offsetWidth - 12);
+      list.style.left = (Math.max(12, left) - rect.left) + 'px';
+      const ceiling = document.querySelector('.site-header')?.getBoundingClientRect().bottom || 0;
+      const above = rect.top - ceiling - 20;
+      const below = document.documentElement.clientHeight - rect.bottom - 20;
+      const up = below < list.scrollHeight + 2 && above > below;
+      list.classList.toggle('opens-up', up);
+      list.style.maxHeight = Math.max(96, up ? above : below) + 'px';
+    }
     menu.addEventListener('toggle', () => {
       if (summary) summary.setAttribute('aria-expanded', String(menu.open));
-      if (!menu.open) return;
-      list.classList.remove('is-right');
-      if (list.getBoundingClientRect().right > window.innerWidth - 8) {
-        list.classList.add('is-right');
-      }
+      positionList();
     });
+    window.addEventListener('resize', positionList);
   });
 
   document.addEventListener('click', (e) => {

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+  <symbol id="acervo" viewBox="0 0 72 48">
+    <path d="M6 22v5m6-11v16m6-21v26m6-19v12m6-23v34m6-29v24m6-16v8m6-12v16m6-22v28m6-20v12m6-8v5"/>
+  </symbol>
+  <symbol id="encore" viewBox="0 0 72 48">
+    <path d="M7 12h28m7 0h21M7 20h12m7 0h19m7 0h11M7 28h20m7 0h29M7 36h12m7 0h9m7 0h21" stroke-width="4"/>
+  </symbol>
+  <symbol id="apuracao" viewBox="0 0 72 48">
+    <path d="M6 37h60M9 30l22-15 13 7 20-14M9 11l22 15 13-3 20 7" />
+    <circle cx="31" cy="15" r="3" fill="currentColor"/>
+  </symbol>
+  <symbol id="astraea" viewBox="0 0 72 48">
+    <g transform="rotate(-24 36 24)"><ellipse cx="36" cy="24" rx="33" ry="10"/><ellipse cx="36" cy="24" rx="16" ry="16"/><circle cx="59" cy="17" r="3" fill="currentColor"/></g>
+  </symbol>
+  <symbol id="olheiro" viewBox="0 0 72 48">
+    <path d="M36 3 58 19 50 44H22L14 19Z" opacity=".45"/>
+    <path d="M36 3v21l22-5M14 19l22 5-14 20m14-20 14 20" opacity=".35"/>
+    <path d="M36 9 53 20 42 33 24 41 25 21Z" fill="currentColor" fill-opacity=".14"/>
+  </symbol>
+  <symbol id="bot" viewBox="0 0 72 48">
+    <path d="M5 25h13l6-13 9 26 10-32 7 25 6-11 4 5h7"/>
+  </symbol>
+  <symbol id="finance" viewBox="0 0 72 48">
+    <rect x="9" y="9" width="54" height="32" rx="6"/><path d="M9 18h54M17 31h14M51 31h4"/>
+  </symbol>
+</svg>
