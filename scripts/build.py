@@ -67,7 +67,7 @@ def render_header(tpl, path, is_en):
         )
 
         def fix_href(m):
-            href = m.group(2)
+            href = m.group(2).replace("/#projetos", "/#projects")
             if href == "/en" or href.startswith("/en/"):
                 return m.group(0)
             seg = re.split(r"[/#]", href.lstrip("/"))[0]
