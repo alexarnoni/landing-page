@@ -22,13 +22,10 @@
 const ML_IN_PRODUCTION = true;
 const ACERVO_POWERBI_READY = false;
 
-// Lista de CVs. Para adicionar uma versão em inglês, inclua uma linha com
-// lang: 'en' e o mesmo target: nas páginas em EN ela substitui a versão PT.
-// Enquanto só existir PT, o modo EN mostra o arquivo PT com a marca "(PT)".
+// Cada perfil tem um arquivo por idioma.
 const CV_FILES = [
   {
-    file: '/assets/cv/Alexandre-Arnoni-Analista-de-BI.pdf',
-    target: 'bi', lang: 'pt',
+    file: { pt: '/assets/cv/Alexandre-Arnoni-Analista-de-BI.pdf', en: '/assets/cv/Alexandre-Arnoni-BI-Analyst-EN.pdf' },
     label: { pt: 'BI / Data Analyst', en: 'BI / Data Analyst' },
     desc: {
       pt: 'Para vagas de análise de dados, BI e relatórios.',
@@ -36,8 +33,7 @@ const CV_FILES = [
     }
   },
   {
-    file: '/assets/cv/Alexandre-Arnoni-Ciencia-de-Dados.pdf',
-    target: 'ds', lang: 'pt',
+    file: { pt: '/assets/cv/Alexandre-Arnoni-Ciencia-de-Dados.pdf', en: '/assets/cv/Alexandre-Arnoni-Data-Science-EN.pdf' },
     label: { pt: 'Ciência de Dados', en: 'Data Science' },
     desc: {
       pt: 'Para vagas de ciência de dados e modelagem.',
@@ -45,8 +41,7 @@ const CV_FILES = [
     }
   },
   {
-    file: '/assets/cv/Alexandre-Arnoni-Engenharia-de-Dados.pdf',
-    target: 'de', lang: 'pt',
+    file: { pt: '/assets/cv/Alexandre-Arnoni-Engenharia-de-Dados.pdf', en: '/assets/cv/Alexandre-Arnoni-Data-Engineering-EN.pdf' },
     label: { pt: 'Engenharia de Dados', en: 'Data Engineering' },
     desc: {
       pt: 'Para vagas de engenharia de dados, pipelines e APIs.',
@@ -353,36 +348,22 @@ function initThemeToggle() {
 
 // ─── 8. Menu de download de CV ──────────────────────────────
 
-function cvItemsForPage() {
-  const byTarget = new Map();
-  CV_FILES.forEach((item) => {
-    const current = byTarget.get(item.target);
-    if (!current || (item.lang === PAGE_LANG && current.lang !== PAGE_LANG)) {
-      byTarget.set(item.target, item);
-    }
-  });
-  return [...byTarget.values()];
-}
-
 function initCvMenus() {
   const menus = document.querySelectorAll('[data-cv-menu]');
   if (!menus.length) return;
-  const items = cvItemsForPage();
-  if (!items.length) return;
 
   menus.forEach((menu) => {
     const list = menu.querySelector('.cv-menu-list');
     if (!list) return;
 
-    list.replaceChildren(...items.map((item) => {
+    list.replaceChildren(...CV_FILES.map((item) => {
       const a = document.createElement('a');
       a.className = 'cv-menu-item';
-      a.href = item.file;
+      a.href = item.file[PAGE_LANG];
       a.setAttribute('download', '');
       const name = document.createElement('span');
       name.className = 'cv-menu-name';
-      name.textContent = item.label[PAGE_LANG] +
-        (item.lang !== PAGE_LANG ? ' (' + item.lang.toUpperCase() + ')' : '');
+      name.textContent = item.label[PAGE_LANG];
       const desc = document.createElement('span');
       desc.className = 'cv-menu-desc';
       desc.textContent = item.desc[PAGE_LANG];

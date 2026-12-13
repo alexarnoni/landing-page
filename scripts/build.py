@@ -60,6 +60,8 @@ def render_header(tpl, path, is_en):
     other = counterpart(path, is_en)
     if is_en:
         # texto e links em inglês
+        html = html.replace('<strong>Luro</strong>', '<strong>Luro (PT only)</strong>')
+        html = html.replace('aria-label="Abrir menu"', 'aria-label="Open menu"')
         html = re.sub(
             r'(<(\w+)[^>]*\sdata-en="([^"]*)"[^>]*>)[^<]*(</\2>)',
             lambda m: m.group(1) + m.group(3) + m.group(4),

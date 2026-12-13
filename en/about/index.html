@@ -21,28 +21,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap">
-<link rel="preload" href="/styles.css?v=86e16cd7" as="style">
-<link rel="stylesheet" href="/styles.css?v=86e16cd7">
-<style>
-.lang-banner {
-  background: var(--c-surface);
-  border-bottom: 1px solid var(--c-border);
-  padding: 0.6rem 2.5rem;
-  margin-top: 2rem;
-  font-family: 'JetBrains Mono', monospace;
-  font-size: 11px;
-  color: var(--c-text-muted);
-  max-width: var(--max-width);
-  margin-left: auto;
-  margin-right: auto;
-}
-.lang-banner a {
-  color: var(--c-accent);
-  text-decoration: underline;
-  text-underline-offset: 3px;
-}
-.lang-banner a:hover { color: var(--c-text); }
-</style>
+<link rel="preload" href="/styles.css?v=77816825" as="style">
+<link rel="stylesheet" href="/styles.css?v=77816825">
 </head>
 <body class="hub-page">
 <a href="#main" class="sr-skip">Skip to content</a>
@@ -51,7 +31,7 @@
   <div class="nav-container">
     <a class="brand" href="/en/">alexarnoni.com</a>
     <a href="/about/" id="lang-link-mobile" data-static class="lang-link nav-lang-mobile">PT</a>
-    <button class="nav-toggle nav-pill" type="button" aria-label="Abrir menu" aria-expanded="false" data-nav-toggle>
+    <button class="nav-toggle nav-pill" type="button" aria-label="Open menu" aria-expanded="false" data-nav-toggle>
       <svg class="icon icon-menu" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
         <path d="M4 6h16M4 12h16M4 18h16"/>
       </svg>
@@ -69,7 +49,7 @@
           <div class="nav-dd-panel" id="nav-projects">
             <div class="nav-dd-group">
               <div class="nav-dd-title" data-en="Projects">Projects</div>
-              <a href="/en/apuracao/"><strong>Apuração</strong><span data-en="Live election count with TSE open data">Live election count with TSE open data</span></a>
+              <a href="/en/apuracao/"><strong>Apuração</strong><span data-en="Election results and projection errors">Election results and projection errors</span></a>
               <a href="/en/encore/"><strong>Encore</strong><span data-en="How bands use their own catalogue live">How bands use their own catalogue live</span></a>
               <a href="/en/acervo/"><strong>Acervo</strong><span data-en="12 years of my music listening history">12 years of my music listening history</span></a>
               <a href="/en/astraea/"><strong>Astraea</strong><span data-en="NASA asteroid pipeline and public API">NASA asteroid pipeline and public API</span></a>
@@ -78,7 +58,7 @@
             <div class="nav-dd-group">
               <div class="nav-dd-title" data-en="Archive">Archive</div>
               <a href="/en/bot/"><strong>EV+ Analyzer</strong><span data-en="Odds bot with Telegram alerts">Odds bot with Telegram alerts</span></a>
-              <a href="/finance/"><strong>Luro</strong><span data-en="Personal finance app, frozen on purpose">Personal finance app, frozen on purpose</span></a>
+              <a href="/finance/"><strong>Luro (PT only)</strong><span data-en="Personal finance app · Paused">Personal finance app · Paused</span></a>
             </div>
             <a class="nav-dd-all" href="/en/#projects" data-en="See all projects →">See all projects →</a>
           </div>
@@ -97,8 +77,6 @@
 <main id="main">
 <div class="hub-wrap">
 
-<p class="lang-banner">Luro and Crônicas de Aenvar are only available in Portuguese. Use your browser's translation feature, or <a href="/about/">switch to Portuguese</a>.</p>
-
 <!-- ABOUT HERO -->
 <div class="about-hero reveal">
   <div class="about-hero-tag">
@@ -110,7 +88,7 @@
   <p class="about-hero-desc">I’m a data analyst for the <strong>city of Praia Grande</strong>, Brazil. Before I started working with municipal indicators, I cross-checked employment records to verify <strong>pension compensation</strong> claims between the city and Brazil’s national social security agency.</p>
   <p class="about-hero-desc">More than a decade in the public sector has taught me to look at what happens before a spreadsheet reaches me. Who recorded that number? What did they count? I still ask those questions before putting a metric on a <strong>Power BI</strong> dashboard.</p>
     <p class="about-hero-desc">I work on data engineering projects in my own time. For <strong>Astraea</strong>, I use Python to collect NASA data on asteroids and solar events. I store the records in PostgreSQL, model them with dbt Core and make them available through a public API built with FastAPI.</p>
-    <p class="about-hero-desc">I also write fantasy and short stories. You can read them in Portuguese at <a href="/aenvar/" class="about-hero-link">Crônicas de Aenvar</a>.</p>
+    <p class="about-hero-desc">I also write fantasy and short stories. You can read them at <a href="/aenvar/" class="about-hero-link">Crônicas de Aenvar (PT only)</a>.</p>
   <div class="about-contact-links">
     <a href="https://github.com/alexarnoni" class="about-contact-link" target="_blank" rel="noopener noreferrer"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12a12 12 0 0 0 8.21 11.44c.6.11.82-.26.82-.58v-2.02c-3.34.73-4.04-1.61-4.04-1.61-.55-1.38-1.34-1.75-1.34-1.75-1.1-.75.08-.74.08-.74 1.21.09 1.85 1.24 1.85 1.24 1.08 1.85 2.83 1.32 3.52 1.01.11-.78.42-1.32.76-1.63-2.66-.3-5.46-1.33-5.46-5.93 0-1.31.47-2.38 1.24-3.22-.12-.3-.54-1.52.12-3.18 0 0 1.01-.32 3.3 1.23a11.4 11.4 0 0 1 6 0c2.3-1.55 3.3-1.23 3.3-1.23.66 1.66.24 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.62-2.8 5.62-5.48 5.92.43.37.81 1.1.81 2.22v3.29c0 .32.21.7.82.58A12 12 0 0 0 24 12C24 5.37 18.63 0 12 0Z"/></svg>GitHub</a>
     <a href="https://linkedin.com/in/alexandrearnoni" class="about-contact-link" target="_blank" rel="noopener noreferrer"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM2.4 8.98h5.17V21.6H2.4V8.98Zm7.43 0h4.95v1.73h.07c.69-1.31 2.37-2.7 4.89-2.7 5.23 0 6.2 3.44 6.2 7.92v6.67h-5.17v-5.91c0-1.41-.03-3.24-1.98-3.24-1.99 0-2.3 1.55-2.3 3.14v6.01H9.83V8.98Z"/></svg>LinkedIn</a>
@@ -177,7 +155,7 @@
       <div class="hub-exp-role">Data Analyst</div>
       <div class="hub-exp-org">Praia Grande City Hall · Central de Dados e Estatísticas (CIDE)</div>
       <p class="hub-exp-desc">I develop municipal indicators and build Power BI dashboards for every department in Praia Grande’s city government. The city has 350,000 residents.</p>
-      <p class="hub-exp-desc">I collect data from each department and consolidate, clean and standardize it in Excel. The dashboards support city management and give residents access to public data.</p>
+      <p class="hub-exp-desc">I collect departmental data, clean and standardize it in Excel, and publish dashboards for city officials and residents.</p>
       <p class="hub-exp-desc">The indicators cover 18 areas, including demographics, health, education, public safety, mobility and the environment.</p>
     </div>
   </div>
@@ -250,6 +228,6 @@
   </div>
 </footer>
 <!--/include:footer-->
-<script src="/main.js?v=36005026"></script>
+<script src="/main.js?v=24bd87a5"></script>
 </body>
 </html>

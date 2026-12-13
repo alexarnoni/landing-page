@@ -21,28 +21,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap">
-<link rel="preload" href="/styles.css?v=86e16cd7" as="style">
-<link rel="stylesheet" href="/styles.css?v=86e16cd7">
-<style>
-.lang-banner {
-  background: var(--c-surface);
-  border-bottom: 1px solid var(--c-border);
-  padding: 0.6rem 2.5rem;
-  margin-top: 2rem;
-  font-family: 'JetBrains Mono', monospace;
-  font-size: 11px;
-  color: var(--c-text-muted);
-  max-width: var(--max-width);
-  margin-left: auto;
-  margin-right: auto;
-}
-.lang-banner a {
-  color: var(--c-accent);
-  text-decoration: underline;
-  text-underline-offset: 3px;
-}
-.lang-banner a:hover { color: var(--c-text); }
-</style>
+<link rel="preload" href="/styles.css?v=77816825" as="style">
+<link rel="stylesheet" href="/styles.css?v=77816825">
 </head>
 <body class="hub-page">
 <a href="#main" class="sr-skip">Skip to content</a>
@@ -51,7 +31,7 @@
   <div class="nav-container">
     <a class="brand" href="/en/">alexarnoni.com</a>
     <a href="/" id="lang-link-mobile" data-static class="lang-link nav-lang-mobile">PT</a>
-    <button class="nav-toggle nav-pill" type="button" aria-label="Abrir menu" aria-expanded="false" data-nav-toggle>
+    <button class="nav-toggle nav-pill" type="button" aria-label="Open menu" aria-expanded="false" data-nav-toggle>
       <svg class="icon icon-menu" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
         <path d="M4 6h16M4 12h16M4 18h16"/>
       </svg>
@@ -69,7 +49,7 @@
           <div class="nav-dd-panel" id="nav-projects">
             <div class="nav-dd-group">
               <div class="nav-dd-title" data-en="Projects">Projects</div>
-              <a href="/en/apuracao/"><strong>Apuração</strong><span data-en="Live election count with TSE open data">Live election count with TSE open data</span></a>
+              <a href="/en/apuracao/"><strong>Apuração</strong><span data-en="Election results and projection errors">Election results and projection errors</span></a>
               <a href="/en/encore/"><strong>Encore</strong><span data-en="How bands use their own catalogue live">How bands use their own catalogue live</span></a>
               <a href="/en/acervo/"><strong>Acervo</strong><span data-en="12 years of my music listening history">12 years of my music listening history</span></a>
               <a href="/en/astraea/"><strong>Astraea</strong><span data-en="NASA asteroid pipeline and public API">NASA asteroid pipeline and public API</span></a>
@@ -78,7 +58,7 @@
             <div class="nav-dd-group">
               <div class="nav-dd-title" data-en="Archive">Archive</div>
               <a href="/en/bot/"><strong>EV+ Analyzer</strong><span data-en="Odds bot with Telegram alerts">Odds bot with Telegram alerts</span></a>
-              <a href="/finance/"><strong>Luro</strong><span data-en="Personal finance app, frozen on purpose">Personal finance app, frozen on purpose</span></a>
+              <a href="/finance/"><strong>Luro (PT only)</strong><span data-en="Personal finance app · Paused">Personal finance app · Paused</span></a>
             </div>
             <a class="nav-dd-all" href="/en/#projects" data-en="See all projects →">See all projects →</a>
           </div>
@@ -96,8 +76,6 @@
 
 <main id="main">
 <div class="hub-wrap">
-
-<p class="lang-banner">Luro and Crônicas de Aenvar are only available in Portuguese. Use your browser's translation feature, or <a href="/">switch to Portuguese</a>.</p>
 
 <!-- HERO -->
 <div class="hub-hero reveal">
@@ -250,7 +228,7 @@
       </div>
       <div class="hub-proj-card">
         <svg class="project-mark" viewBox="0 0 72 48" aria-hidden="true"><use href="/assets/project-marks.svg#finance"/></svg>
-        <div class="hub-proj-tag">⬡ Project closed</div>
+        <div class="hub-proj-tag">⬡ Development paused</div>
         <div class="hub-proj-name">Luro</div>
         <div class="hub-proj-desc">I started Luro to learn how to build a personal finance app from scratch. I ended up adding magic link sign-in, bank statement imports and expense categorization using a language model. I paused development to focus on other projects.</div>
         <div class="hub-proj-footer">
@@ -259,7 +237,7 @@
             <span class="hub-proj-pill">PostgreSQL</span>
             <span class="hub-proj-pill">LLM</span>
           </div>
-          <a href="/finance/" class="hub-proj-link" aria-label="View project (PT) · Luro">View project (PT) <span aria-hidden="true">→</span></a>
+          <a href="/finance/" class="hub-proj-link" aria-label="View project (PT only) · Luro">View project (PT only) <span aria-hidden="true">→</span></a>
         </div>
       </div>
       </div>
@@ -279,7 +257,7 @@
       <div class="hub-exp-role">Data Analyst</div>
       <div class="hub-exp-org">Praia Grande City Hall · Central de Dados e Estatísticas (CIDE)</div>
       <p class="hub-exp-desc">I develop municipal indicators and build Power BI dashboards for every department in Praia Grande’s city government. The city has 350,000 residents.</p>
-      <p class="hub-exp-desc">I collect data from each department and consolidate, clean and standardize it in Excel. The dashboards support city management and give residents access to public data.</p>
+      <p class="hub-exp-desc">I collect departmental data, clean and standardize it in Excel, and publish dashboards for city officials and residents.</p>
       <p class="hub-exp-desc">The indicators cover 18 areas, including demographics, health, education, public safety, mobility and the environment.</p>
           <div class="hub-exp-actions">
             <a href="https://www.praiagrande.sp.gov.br/atendimento/Seplan/CIDE/menucide.asp" class="hub-btn-p" target="_blank" rel="noopener noreferrer">CIDE data portal →</a>
@@ -399,6 +377,6 @@
   </div>
 </footer>
 <!--/include:footer-->
-<script src="/main.js?v=36005026"></script>
+<script src="/main.js?v=24bd87a5"></script>
 </body>
 </html>

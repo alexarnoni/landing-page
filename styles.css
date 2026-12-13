@@ -2487,3 +2487,11 @@ html { scroll-padding-top: calc(var(--header-height) + 1.25rem); }
   .proj-stat-label { text-align:right; }
   .proj-ctas a { min-height:44px; justify-content:center; }
 }
+
+/* Olheiro: manter a nota de sincronização depois do conteúdo e das ações. */
+.scouting-hero { row-gap: 1.25rem; }
+.scouting-hero .proj-subtitle, .scouting-hero .proj-note { margin: 0; }
+.scouting-hero .proj-note { grid-column: 1 / -1; max-width: none; font-size: .9rem; }
+@media (min-width: 769px) {
+  .scouting-hero .metric-figure { grid-column: 2; grid-row: 1 / 3; }
+}
