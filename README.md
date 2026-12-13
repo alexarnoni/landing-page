@@ -8,13 +8,13 @@ Site pessoal hospedado no Cloudflare Pages.
 index.html              — página principal (hub de projetos)
 styles.css              — estilos globais
 main.js                 — scripts globais (cursor, scroll reveal, nav overflow)
-include-partials.js     — carrega header e footer via fetch
+scripts/build.py        — build estático (injeta header/footer, hashes, meta tags)
 404.html                — página de erro
 robots.txt
 sitemap.xml
 _headers                — headers HTTP (CSP, cache)
 _redirects              — redirecionamentos Cloudflare Pages
-partials/header.html
+partials/header.html    — fonte do header (injetado no HTML pelo build)
         footer.html
 about/index.html        — página sobre
 apuracao/index.html      — Apuração ao vivo — eleições 2026 (TSE) e midterms EUA
@@ -35,6 +35,20 @@ aenvar/                 — Crônicas de Aenvar
 | Luro Finance  | /finance/           | —                                  |
 | EV+ Analyzer  | /bot/               | —                                  |
 | Crônicas      | /aenvar/            | https://medium.com/@alexarnoni     |
+
+## Build (obrigatório depois de editar certos arquivos)
+
+Header e footer não são mais carregados por fetch: o `scripts/build.py` injeta
+os dois direto em cada página, marca o link ativo, gera canonical/hreflang/twitter
+e carimba `?v=<hash>` em `styles.css` e `main.js`. O cache dos dois arquivos é de
+um ano, então o hash é o que faz uma mudança chegar ao visitante.
+
+```
+python scripts/build.py          # aplica
+python scripts/build.py --check  # só confere (código 1 se faltar rodar)
+```
+
+Rode depois de editar `partials/*`, `styles.css`, `main.js` ou o `<head>` de qualquer página.
 
 ## Visualizar localmente
 

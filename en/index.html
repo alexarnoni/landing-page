@@ -9,15 +9,20 @@
 <meta property="og:description" content="Data analyst at the Praia Grande City Hall. Pipelines and APIs with NASA, football and Spotify data in personal projects.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://alexarnoni.com/en/">
-<meta property="og:image" content="https://alexarnoni.com/assets/og-home.svg">
+<meta property="og:image" content="https://alexarnoni.com/assets/og-home.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<link rel="canonical" href="https://alexarnoni.com/en/">
 <link rel="alternate" hreflang="pt" href="https://alexarnoni.com/">
 <link rel="alternate" hreflang="en" href="https://alexarnoni.com/en/">
+<link rel="alternate" hreflang="x-default" href="https://alexarnoni.com/">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap">
-<link rel="preload" href="/styles.css?v=3" as="style">
-<link rel="stylesheet" href="/styles.css?v=3">
+<link rel="preload" href="/styles.css?v=d2ffa77a" as="style">
+<link rel="stylesheet" href="/styles.css?v=d2ffa77a">
 <style>
 .lang-banner {
   background: var(--c-surface);
@@ -41,7 +46,53 @@
 </head>
 <body class="hub-page">
 <a href="#main" class="sr-skip">Skip to content</a>
-<div data-include="header"></div>
+<!--include:header-->
+<header class="site-header">
+  <div class="nav-container">
+    <a class="brand" href="/en/">alexarnoni.com</a>
+    <a href="/" id="lang-link-mobile" data-static class="lang-link nav-lang-mobile">PT</a>
+    <button class="nav-toggle nav-pill" type="button" aria-label="Abrir menu" aria-expanded="false" data-nav-toggle>
+      <svg class="icon icon-menu" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+        <path d="M4 6h16M4 12h16M4 18h16"/>
+      </svg>
+      <svg class="icon icon-close" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+        <path d="M6 6l12 12M18 6l-12 12"/>
+      </svg>
+    </button>
+    <nav class="site-nav" id="primary-navigation" data-nav-menu data-menu-hidden>
+      <ul class="nav-list">
+        <li class="nav-dd">
+          <button type="button" class="nav-dd-btn" aria-expanded="false" aria-controls="nav-projects" data-dd-toggle>
+            <span data-en="Projects">Projects</span>
+            <svg class="nav-dd-caret" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+          <div class="nav-dd-panel" id="nav-projects">
+            <div class="nav-dd-group">
+              <div class="nav-dd-title" data-en="Projects">Projects</div>
+              <a href="/en/apuracao/"><strong>Apuração</strong><span data-en="Live election count with TSE open data">Live election count with TSE open data</span></a>
+              <a href="/en/encore/"><strong>Encore</strong><span data-en="How bands use their own catalogue live">How bands use their own catalogue live</span></a>
+              <a href="/en/acervo/"><strong>Acervo</strong><span data-en="12 years of my music listening history">12 years of my music listening history</span></a>
+              <a href="/en/astraea/"><strong>Astraea</strong><span data-en="NASA asteroid pipeline and public API">NASA asteroid pipeline and public API</span></a>
+              <a href="/en/olheiro/"><strong>Olheiro</strong><span data-en="Team analysis and scouting, Brasileirão">Team analysis and scouting, Brasileirão</span></a>
+            </div>
+            <div class="nav-dd-group">
+              <div class="nav-dd-title" data-en="Archive">Archive</div>
+              <a href="/en/bot/"><strong>EV+ Analyzer</strong><span data-en="Odds bot with Telegram alerts">Odds bot with Telegram alerts</span></a>
+              <a href="/finance/"><strong>Luro</strong><span data-en="Personal finance app, frozen on purpose">Personal finance app, frozen on purpose</span></a>
+            </div>
+            <a class="nav-dd-all" href="/en/#projetos" data-en="See all projects →">See all projects →</a>
+          </div>
+        </li>
+        <li><a href="/en/about/" data-en="About">About</a></li>
+        <li id="lang-toggle"><a href="/" id="lang-link" data-static class="lang-link">PT</a></li>
+        <li>
+          <button class="theme-toggle" id="theme-toggle" aria-label="Alternar tema" title="Alternar tema claro/escuro">🌙</button>
+        </li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<!--/include:header-->
 
 <main id="main">
 <div class="hub-wrap">
@@ -54,11 +105,11 @@
   <div class="hub-hero-tag">
     <span class="hub-hero-dot" aria-hidden="true"></span>
     <span>Data Analyst · Data Engineering</span>
-    <span class="hub-hero-loc">· São Paulo, BR</span>
+    <span class="hub-hero-loc">· Praia Grande, SP</span>
   </div>
   <h1 class="hub-hero-name">Alexandre<br>Arnoni</h1>
   <div class="hub-hero-divider"></div>
-  <p class="hub-hero-desc">By day, I turn data from a city of 350 thousand people into dashboards for managers and residents. By night, I build pipelines and APIs with data from NASA, football and 12 years of Spotify.</p>
+  <p class="hub-hero-desc">By day, I build dashboards for city officials and residents in Praia Grande, a Brazilian city of 350,000. By night, I build pipelines and APIs using NASA data, Brazilian football stats and 12 years of my Spotify listening history.</p>
   <div class="hub-hero-ctas">
     <a href="#projects" class="hub-btn-p">View Projects</a>
     <a href="#contact" class="hub-btn-s hub-btn-s--highlight">Get in touch</a>
@@ -69,36 +120,11 @@
   </div>
 </div>
 
-<div class="hub-hero-right" id="astraea-panel-wrap" aria-hidden="true" hidden>
-      <div class="hub-panel" id="astraea-panel">
-        <div class="hub-panel-header">
-          <span class="hub-panel-title">Astraea · NEO Feed</span>
-          <span class="hub-panel-live">API · daily update</span>
-        </div>
-        <div id="neo-rows"></div>
-        <div class="hub-stats">
-          <div class="hub-stat">
-            <div class="hub-stat-val" id="stat-asteroids">…</div>
-            <div class="hub-stat-label">close approaches</div>
-          </div>
-          <div class="hub-stat">
-            <div class="hub-stat-val" id="stat-hazardous">…</div>
-            <div class="hub-stat-label">PHA-flagged</div>
-          </div>
-          <div class="hub-stat">
-            <div class="hub-stat-val" id="stat-solar">…</div>
-            <div class="hub-stat-label">solar events</div>
-          </div>
-        </div>
-        <div class="hub-panel-footer">
-          <a href="https://astraea.alexarnoni.com" class="hub-panel-link" target="_blank" rel="noopener noreferrer">→ astraea.alexarnoni.com</a>
-        </div>
-      </div>
-    </div>
+<img class="hub-pipeline" src="/assets/pipeline.svg#en" width="420" height="440" alt="Example pipeline from NASA, Spotify and football data through Python, PostgreSQL and dbt Core to FastAPI and a dashboard.">
 
     <div class="hub-about">
   <div class="hub-about-label">about</div>
-  <p class="hub-about-text">More than ten years in the public sector taught me that good data is data someone can actually use. That's what I try to build, on and off the clock.</p>
+  <p class="hub-about-text">More than a decade in the public sector has taught me that good data is data someone can actually use. That’s what I aim for at work and in my own projects.</p>
 </div>
 </div>
 
@@ -110,25 +136,9 @@
 </div>
 <div class="hub-proj-grid">
       <div class="hub-proj-card">
-        <div class="hub-proj-tag">⬡ Edition closed</div>
-        <div class="hub-proj-name">Apuração ao vivo</div>
-        <div class="hub-proj-desc">I track the 2026 runoff count in near real time from open TSE data and project the final result while showing how much the projection missed. A similar dashboard covered the US midterms.</div>
-        <div class="hub-proj-footer">
-          <div class="hub-proj-stack">
-            <span class="hub-proj-pill">JavaScript</span>
-            <span class="hub-proj-pill">TSE</span>
-            <span class="hub-proj-pill">Cloudflare</span>
-          </div>
-          <div style="display:flex;gap:12px;">
-            <a href="/en/apuracao/" class="hub-proj-link">view project →</a>
-            <a href="https://github.com/alexarnoni/apuracao-eleicoes" class="hub-proj-link" target="_blank" rel="noopener noreferrer">github →</a>
-          </div>
-        </div>
-      </div>
-      <div class="hub-proj-card">
         <div class="hub-proj-tag">⬡ In production</div>
         <div class="hub-proj-name">Encore</div>
-        <div class="hub-proj-desc">I measure how seven bands use their own catalogue live: repertoire age, rotation and song survival across a career, built from real setlist data.</div>
+        <div class="hub-proj-desc">Which songs make it from one tour to the next? I analyze setlists from seven bands. Airflow coordinates data collection from two APIs and dbt models the data behind the site.</div>
         <div class="hub-proj-footer">
           <div class="hub-proj-stack">
             <span class="hub-proj-pill">Python</span>
@@ -144,7 +154,7 @@
       <div class="hub-proj-card">
         <div class="hub-proj-tag">⬡ In production</div>
         <div class="hub-proj-name">Acervo</div>
-        <div class="hub-proj-desc">I turned 12 years of my own listening history into a data pipeline and public dashboard that tells how my taste changed over time.</div>
+        <div class="hub-proj-desc">My top artist accounted for 36% of my Spotify plays in 2020. In 2025, the year’s top artist accounted for 10%. I used Python to analyze roughly 413,000 records from 12 years of Spotify history and built a public dashboard to explore my listening habits.</div>
         <div class="hub-proj-footer">
           <div class="hub-proj-stack">
             <span class="hub-proj-pill">Python</span>
@@ -160,7 +170,7 @@
       <div class="hub-proj-card">
         <div class="hub-proj-tag">⬡ In production</div>
         <div class="hub-proj-name">Astraea</div>
-        <div class="hub-proj-desc">I connect NASA's API to a data pipeline and expose everything through a public API. A model estimates the probability that an asteroid carries NASA's PHA flag; the risk shown comes from my own rule.</div>
+        <div class="hub-proj-desc">I collect NASA data on asteroids and solar events, model it with dbt and serve it through FastAPI. A model estimates how likely NASA is to classify an asteroid as potentially hazardous. The dashboard uses a separate rule to assess risk.</div>
         <div class="hub-proj-footer">
           <div class="hub-proj-stack">
             <span class="hub-proj-pill">FastAPI</span>
@@ -173,13 +183,29 @@
           </div>
         </div>
       </div>
+      <div class="hub-proj-card">
+        <div class="hub-proj-tag">⬡ Edition closed</div>
+        <div class="hub-proj-name">Apuração ao vivo</div>
+        <div class="hub-proj-desc">How much does a projection change as votes come in? I tracked Brazil’s 2026 runoff using open data from the electoral court. The dashboard compares projections made during the count with the final result.</div>
+        <div class="hub-proj-footer">
+          <div class="hub-proj-stack">
+            <span class="hub-proj-pill">JavaScript</span>
+            <span class="hub-proj-pill">TSE</span>
+            <span class="hub-proj-pill">Cloudflare</span>
+          </div>
+          <div style="display:flex;gap:12px;">
+            <a href="/en/apuracao/" class="hub-proj-link">view project →</a>
+            <a href="https://github.com/alexarnoni/apuracao-eleicoes" class="hub-proj-link" target="_blank" rel="noopener noreferrer">github →</a>
+          </div>
+        </div>
+      </div>
     </div>
 
     <div class="hub-proj-group">
       <div class="hub-proj-grid">
       <div class="hub-proj-card">
         <div class="hub-proj-name">Olheiro</div>
-        <div class="hub-proj-desc">Team performance analysis and talent identification for the Brazilian Série A, with Garimpo, a model that rates players by position. Data from the SportDB API. Sync is paused due to API cost; the code and the data already collected remain available.</div>
+        <div class="hub-proj-desc">I built Garimpo to compare players by position in Brazil’s Série A. I paused updates because of the cost of the SportDB API. The code and the data I collected are still available.</div>
         <div class="hub-proj-footer">
           <div class="hub-proj-stack">
             <span class="hub-proj-pill">FastAPI</span>
@@ -201,7 +227,7 @@
       <div class="hub-proj-card">
         <div class="hub-proj-tag">⬡ Closed</div>
         <div class="hub-proj-name">EV+ Sports Analyzer</div>
-        <div class="hub-proj-desc">Bot that analyzed odds across 200+ leagues, calculated expected value and sent Telegram alerts, with history in SQLite. Project closed.</div>
+        <div class="hub-proj-desc">I built a bot that tracked odds across more than 200 leagues, calculated expected value and sent Telegram alerts. I stored the history in SQLite. The bot is no longer running.</div>
         <div class="hub-proj-footer">
           <div class="hub-proj-stack">
             <span class="hub-proj-pill">Python</span>
@@ -217,7 +243,7 @@
       </div>
       <div class="hub-proj-card">
         <div class="hub-proj-name">Luro</div>
-        <div class="hub-proj-desc">Started wanting to learn how to build an app from scratch. What was supposed to be simple turned into magic link auth, double CSRF, statement importer and LLM categorisation. Intentionally frozen to focus on other projects.</div>
+        <div class="hub-proj-desc">I started Luro to learn how to build a personal finance app from scratch. I ended up adding magic link sign-in, bank statement imports and expense categorization using a language model. I paused development to focus on other projects.</div>
         <div class="hub-proj-footer">
           <div class="hub-proj-stack">
             <span class="hub-proj-pill">FastAPI</span>
@@ -243,7 +269,9 @@
     <div>
       <div class="hub-exp-role">Data Analyst</div>
       <div class="hub-exp-org">Praia Grande City Hall · Central de Dados e Estatísticas (CIDE)</div>
-      <p class="hub-exp-desc">I collect data and receive spreadsheets from the city departments, clean and standardize them in Excel, and build Power BI dashboards, from raw data to finished dashboard. They cover municipal indicators for Praia Grande (350 thousand residents) across 18 thematic areas, such as demographics, health, education, public safety, mobility and environment, built together with the CIDE team.</p>
+      <p class="hub-exp-desc">I develop municipal indicators and build Power BI dashboards for every department in Praia Grande’s city government. The city has 350,000 residents.</p>
+      <p class="hub-exp-desc">I collect data from each department and consolidate, clean and standardize it in Excel. The dashboards support city management and give residents access to public data.</p>
+      <p class="hub-exp-desc">The indicators cover 18 areas, including demographics, health, education, public safety, mobility and the environment.</p>
           <div class="hub-exp-actions">
             <a href="https://www.praiagrande.sp.gov.br/atendimento/Seplan/CIDE/menucide.asp" class="hub-btn-p" target="_blank" rel="noopener noreferrer">CIDE data portal →</a>
             <a href="https://app.powerbi.com/view?r=eyJrIjoiZDAyYTFmOWQtZmU2MS00YzZkLTg0N2QtMGE4Mjg5MDI5MmM3IiwidCI6ImJkOTFhMDZhLTAzMGMtNDBiNC1hMWUzLTE5Y2Y4ODE0Zjk2MCJ9" class="hub-btn-s" target="_blank" rel="noopener noreferrer">Economic Activity →</a>
@@ -256,7 +284,7 @@
     <div>
       <div class="hub-exp-role">Section Head — Pension Compensation</div>
       <div class="hub-exp-org">Praia Grande City Hall</div>
-      <p class="hub-exp-desc">Responsible for the Comprev section (pension compensation between the municipal RPPS and INSS). Cross-referencing and validating employment records data, processing administrative cases and producing management reports.</p>
+      <p class="hub-exp-desc">Head of the pension compensation (Comprev) section between the municipal RPPS and INSS. Cross-referencing and validating employment records data, processing administrative cases and producing management reports.</p>
     </div>
   </div>
   <div class="hub-exp-row">
@@ -264,7 +292,7 @@
     <div>
       <div class="hub-exp-role">Administrative Agent</div>
       <div class="hub-exp-org">FPGPREV · Praia Grande</div>
-      <p class="hub-exp-desc">Administrative process and records management. First systematic contact with organising and validating data at scale.</p>
+      <p class="hub-exp-desc">Management of administrative cases and of physical and digital records, public service, and organization and validation of large volumes of data.</p>
     </div>
   </div>
 </div>
@@ -278,7 +306,14 @@
 </div>
 <div class="hub-stack-groups">
   <div class="hub-stack-group">
-    <div class="hub-stack-label">data & pipelines</div>
+    <div class="hub-stack-label">at work</div>
+    <div class="hub-stack-pills">
+      <span class="hub-stack-pill">Excel</span>
+      <span class="hub-stack-pill">Power BI</span>
+    </div>
+  </div>
+  <div class="hub-stack-group">
+    <div class="hub-stack-label">projects · data & pipelines</div>
     <div class="hub-stack-pills">
       <span class="hub-stack-pill">Python</span>
           <span class="hub-stack-pill">SQL</span>
@@ -286,13 +321,11 @@
       <span class="hub-stack-pill">dbt Core</span>
       <span class="hub-stack-pill">PostgreSQL</span>
       <span class="hub-stack-pill">scikit-learn</span>
-      <span class="hub-stack-pill">Excel</span>
-          <span class="hub-stack-pill">Power BI</span>
       <span class="hub-stack-pill">Airflow (learning)</span>
     </div>
   </div>
   <div class="hub-stack-group">
-    <div class="hub-stack-label">apis & backend</div>
+    <div class="hub-stack-label">projects · apis & backend</div>
     <div class="hub-stack-pills">
       <span class="hub-stack-pill">FastAPI</span>
       <span class="hub-stack-pill">APScheduler</span>
@@ -335,8 +368,28 @@
 </div>
 </main>
 
-<div data-include="footer"></div>
-<script src="/include-partials.js?v=3"></script>
-<script src="/main.js?v=3"></script>
+<!--include:footer-->
+<footer class="site-footer">
+  <div class="footer-inner">
+    <p class="footer-copy">© <span class="js-year">2026</span> Alexandre Arnoni Nieri de Freitas</p>
+    <p class="site-tagline">Movido por código, dados e criatividade.</p>
+    <nav class="footer-links" aria-label="Redes profissionais">
+      <a class="footer-link" href="https://github.com/alexarnoni" target="_blank" rel="noopener noreferrer">
+        <svg class="footer-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+          <path d="M12 0C5.37 0 0 5.37 0 12a12 12 0 0 0 8.21 11.44c.6.11.82-.26.82-.58v-2.02c-3.34.73-4.04-1.61-4.04-1.61-.55-1.38-1.34-1.75-1.34-1.75-1.1-.75.08-.74.08-.74 1.21.09 1.85 1.24 1.85 1.24 1.08 1.85 2.83 1.32 3.52 1.01.11-.78.42-1.32.76-1.63-2.66-.3-5.46-1.33-5.46-5.93 0-1.31.47-2.38 1.24-3.22-.12-.3-.54-1.52.12-3.18 0 0 1.01-.32 3.3 1.23a11.4 11.4 0 0 1 6 0c2.3-1.55 3.3-1.23 3.3-1.23.66 1.66.24 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.62-2.8 5.62-5.48 5.92.43.37.81 1.1.81 2.22v3.29c0 .32.21.7.82.58A12 12 0 0 0 24 12C24 5.37 18.63 0 12 0Z" />
+        </svg>
+        <span>GitHub</span>
+      </a>
+      <a class="footer-link" href="https://www.linkedin.com/in/alexandrearnoni/" target="_blank" rel="noopener noreferrer">
+        <svg class="footer-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+          <path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM2.4 8.98h5.17V21.6H2.4V8.98Zm7.43 0h4.95v1.73h.07c.69-1.31 2.37-2.7 4.89-2.7 5.23 0 6.2 3.44 6.2 7.92v6.67h-5.17v-5.91c0-1.41-.03-3.24-1.98-3.24-1.99 0-2.3 1.55-2.3 3.14v6.01H9.83V8.98Z" />
+        </svg>
+        <span>LinkedIn</span>
+      </a>
+    </nav>
+  </div>
+</footer>
+<!--/include:footer-->
+<script src="/main.js?v=d29e0930"></script>
 </body>
 </html>

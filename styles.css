@@ -373,6 +373,17 @@ html.nav-overflow .nav-toggle {
   border-bottom: 2px solid var(--c-bg-dark);
 }
 
+.hub-pipeline {
+  place-self: center;
+  width: min(100%, 420px);
+  height: auto;
+  min-width: 0;
+}
+
+[data-theme="dark"] .hub-pipeline {
+  filter: invert(1) hue-rotate(180deg);
+}
+
 .hub-hero-tag {
   font-family: 'JetBrains Mono', monospace;
   font-size: var(--fs-mono-sm);
@@ -2230,4 +2241,73 @@ html[data-theme="dark"].nav-overflow .site-nav.is-open {
   .site-nav.is-open { align-items: stretch; }
   .site-nav.is-open .nav-list { align-items: stretch; width: 100%; }
   .site-nav.is-open .nav-list li { text-align: left; }
+}
+
+/* Painel "Do dado ao painel": dois fluxos em etapas, com um pulso que percorre cada um */
+.hub-flow-lane {
+  padding: 0.9rem 1.25rem 0.7rem;
+  border-bottom: 1px solid var(--c-border);
+}
+.hub-flow-label {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: var(--fs-mono-xs);
+  color: var(--c-soft);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 0.4rem;
+}
+.hub-flow-steps {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.hub-flow-steps li {
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 1rem;
+  padding: 0.35rem 0 0.35rem 1.25rem;
+  font-size: var(--fs-sm);
+}
+.hub-flow-steps li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 50%;
+  width: 7px;
+  height: 7px;
+  margin-top: -3.5px;
+  border-radius: 50%;
+  background: var(--c-border);
+  animation: hub-flow-pulse 5s ease-in-out infinite;
+  animation-delay: calc(var(--i) * 0.6s);
+}
+.hub-flow-steps li:not(:last-child)::after {
+  content: '';
+  position: absolute;
+  left: 3px;
+  top: calc(50% + 4px);
+  width: 1px;
+  height: 100%;
+  background: var(--c-border);
+}
+.hub-flow-k {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: var(--fs-mono-xs);
+  color: var(--c-text-dim);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+.hub-flow-v {
+  color: var(--c-text);
+  font-weight: 500;
+  text-align: right;
+}
+@keyframes hub-flow-pulse {
+  0%, 22%, 100% { background: var(--c-border); transform: scale(1); }
+  6%, 14% { background: var(--c-live); transform: scale(1.35); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .hub-flow-steps li::before { animation: none; background: var(--c-accent); }
 }

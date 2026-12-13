@@ -298,6 +298,7 @@ function updateLangLink() {
   }
 
   langLinks.forEach((link) => {
+    if (link.hasAttribute('data-static')) return; // href definido no build
     link.textContent = label;
     link.href = href;
   });
@@ -495,29 +496,22 @@ async function loadAstraeaModel() {
 }
 
 // ─── Inicialização ─────────────────────────────────────────
+// Header e footer são injetados no HTML por scripts/build.py,
+// então tudo inicializa de uma vez no DOMContentLoaded.
 
 document.addEventListener('DOMContentLoaded', () => {
   initTheme();
   updateCopyrightYear();
   checkNavOverflow();
   initMobileMenu();
+  initProjectsDropdown();
+  initThemeToggle();
   initReveal();
   applyFlags();
   initCvMenus();
   loadAstraeaData();
   loadAstraeaModel();
   updateLangLink();
-});
-
-document.addEventListener('partials:ready', () => {
-  updateCopyrightYear();
-  checkNavOverflow();
-  initMobileMenu();
-  initReveal();
-  updateLangLink();
-  initProjectsDropdown();
-  initThemeToggle();
-  updateThemeButton(document.documentElement.getAttribute('data-theme') || 'light');
 });
 
 window.addEventListener('resize', debouncedCheckNavOverflow);

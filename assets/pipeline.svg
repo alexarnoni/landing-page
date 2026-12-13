@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 440" width="420" height="440">
+  <style>
+    text {font:600 15px Inter,Arial,sans-serif;fill:#32325b;text-anchor:middle}
+    .stage {font:11px monospace;letter-spacing:1px;fill:#636388}
+    .node {fill:#fafaff;stroke:#c3c3dd}
+    .icon {fill:none;stroke:#595989;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+    .pulse {stroke:#19896f;stroke-width:5;stroke-dasharray:1 110;opacity:0}
+    @media (prefers-reduced-motion:no-preference) {
+      .node rect,.pulse {animation:highlight 8s linear var(--start,0s) infinite}
+      .pulse {animation-name:transfer}
+      .short {animation-name:hop}
+    }
+    @keyframes highlight {
+      0%,11% {stroke-width:1}
+      2%,8% {stroke:#19896f;stroke-width:2.5}
+    }
+    @keyframes transfer {
+      0% {stroke-dashoffset:0;opacity:0}
+      1%,19% {opacity:1}
+      20%,100% {stroke-dashoffset:-99;opacity:0}
+    }
+    @keyframes hop {
+      0% {stroke-dashoffset:0;opacity:0}
+      1%,9% {opacity:1}
+      10%,100% {stroke-dashoffset:-99;opacity:0}
+    }
+    .en,#en:target ~ .pt {display:none}
+    #en:target ~ .en {display:inline}
+  </style>
+  <defs>
+    <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r=".9" fill="#8585bc" opacity=".26"/></pattern>
+    <g id="inputs">
+      <path pathLength="100" d="M66 89v14q0 16 16 16h112q16 0 16 16v12"/>
+      <path pathLength="100" d="M354 89v14q0 16-16 16H226q-16 0-16 16v12"/>
+      <path pathLength="100" d="M210 89v58"/>
+    </g>
+    <path id="to-db" pathLength="100" d="M210 192V215"/>
+    <path id="to-dbt" pathLength="100" d="M210 260V283"/>
+    <g id="outputs">
+      <path pathLength="100" d="M210 328v8q0 16-16 16h-68q-16 0-16 16v9"/>
+      <path pathLength="100" d="M210 328v8q0 16 16 16h68q16 0 16 16v9"/>
+    </g>
+  </defs>
+  <rect width="420" height="440" fill="url(#dots)"/>
+  <g fill="none" stroke="#acacd1" stroke-width="1.5" stroke-linecap="round">
+    <use href="#inputs"/><use href="#to-db"/><use href="#to-dbt"/><use href="#outputs"/>
+    <use class="pulse" href="#inputs" style="--start:.6s"/>
+    <use class="pulse short" href="#to-db" style="--start:2.8s"/>
+    <use class="pulse short" href="#to-dbt" style="--start:4.2s"/>
+    <use class="pulse" href="#outputs" style="--start:5.6s"/>
+  </g>
+  <g class="node">
+    <rect x="9" y="15" width="114" height="74" rx="15"/><rect x="153" y="15" width="114" height="74" rx="15"/><rect x="297" y="15" width="114" height="74" rx="15"/>
+    <rect x="117" y="147" style="--start:2.1s" width="186" height="45" rx="12"/>
+    <rect x="117" y="215" style="--start:3.5s" width="186" height="45" rx="12" fill="#555584" stroke="#555584"/>
+    <rect x="117" y="283" style="--start:4.9s" width="186" height="45" rx="12"/>
+    <rect x="29" y="377" style="--start:7.1s" width="162" height="48" rx="13"/><rect x="229" y="377" style="--start:7.1s" width="162" height="48" rx="13"/>
+  </g>
+  <g class="icon">
+    <circle cx="66" cy="41" r="10"/><ellipse cx="66" cy="41" rx="17" ry="4" transform="rotate(-30 66 41)"/>
+    <path d="M198 39v5m6-10v14m6-20v26m6-19v12m6-9v6"/>
+    <circle cx="354" cy="41" r="12"/><path d="m354 35 6 4-2 7h-8l-2-7zM354 35v-6m6 10 5-2m-17 2-5-2m7 9-3 4m11-4 3 4"/>
+    <path d="m140 164-6 6 6 6m11-12 6 6-6 6m-3-14-5 16"/>
+    <g stroke="white"><ellipse cx="145" cy="231" rx="10" ry="4"/><path d="M135 231v13a10 4 0 0 0 20 0v-13m-20 6a10 4 0 0 0 20 0"/></g>
+    <path d="m145 295 12 6-12 6-12-6zM133 306l12 6 12-6m-24 5 12 6 12-6"/>
+    <path d="M62 391q-5 0-5 5t-4 5q4 0 4 5t5 5m7-20q5 0 5 5t4 5q-4 0-4 5t-5 5"/>
+    <path d="M250 410v-8m7 8v-18m7 18v-12" stroke-width="4"/>
+  </g>
+  <text x="66" y="74">NASA</text><text x="210" y="74">Spotify</text>
+  <text x="220" y="175">Python</text><text x="226" y="243" style="fill:white">PostgreSQL</text><text x="220" y="311">dbt Core</text>
+  <text x="127" y="406">FastAPI</text><text x="326" y="406">Dashboard</text>
+  <g id="en"/>
+  <text class="pt" x="354" y="74">Futebol</text><text class="en" x="354" y="74">Football</text>
+</svg>
